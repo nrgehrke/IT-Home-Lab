@@ -139,17 +139,52 @@ Performed diagnostic checks to establish a baseline for future home lab projects
 
 ## DHCP Reservation
 
-Pending configuration.
+1. Identified the current network configuration using the following commands:
+
+   | Command | Purpose |
+   |---|---|
+   | `ip a` | Displays detailed network interface information |
+   | `ip -br addr` | Displays summarized interface status and IP addresses |
+   | `ip link show wlan0` | Identifies the wireless interface and MAC address |
+   | `ip route` | Identifies the default gateway and routing information |
+
+2. Accessed the router's administrative interface using the default gateway address.
+3. Navigated to Advanced > Network Settings > IPv4 Address Distribution > Connection List.
+4. Identified the Raspberry Pi by matching its IPv4 and MAC addresses.
+5. Modified the existing DHCP lease by enabling Static Lease Type.
+6. Verified that the lease type changed to Static and the expiration changed to Never.
+7. Rebooted the Raspberry Pi using `sudo reboot`.
+8. Verified that the reserved IPv4 address and default gateway remained unchanged.
+9. Validated SSH connectivity using both the hostname and reserved IPv4 address.
 
 # Results
 
-Successfully performed a clean installation of Raspberry Pi OS Lite, replacing the outdated operating system with a lightweight 64-bit Linux distribution.
+Successfully configured a Raspberry Pi 4 Model B for headless utilization in future home lab projects.
 
-Resolved SD card detection issues through hardware troubleshooting and implementation of an alternative card reader.
+- Installed Raspberry Pi OS Lite (64-bit).
+- Updated operating system packages and verified bootloader firmware.
+- Verified system memory, storage, temperature, and power health.
+- Configured and validated remote access through SSH.
+- Established a DHCP reservation for consistent IPv4 addressing.
+- Verified network configuration following a system reboot.
+- Diagnosed and resolved an SSH host key mismatch while maintaining host authentication security.
 
-Established headless administration through SSH, installed available system updates, verified firmware status, and established a baseline of system health and resource utilization.
+The Raspberry Pi is now operational and ready for future home lab projects.
 
-The Raspberry Pi is operational and ready for additional network configuration and future home lab projects.
+## Troubleshooting
+### SSH Host Key Mismatch
+1. Attempted to establish an SSH connection using the reserved IPv4 address.
+2. Received a "REMOTE HOST IDENTIFICATION HAS CHANGED" warning.
+3. Identified the operating system reinstallation as the likely cause of the outdated SSH host keys.
+4. Established an SSH connection using the previously trusted hostname.
+5. Retrieved the current ED25519 host key fingerprint using:
+   - `ssh-keygen -lf /etc/ssh/ssh_host_ed25519_key.pub`
+6. Compared the retrieved fingerprint against the fingerprint displayed in the SSH warning.
+7. Removed the outdated host key entries from the Windows known_hosts file using:
+   - `ssh-keygen -R <IP_ADDRESS>`
+8. Reestablished the SSH connection using the reserved IPv4 address.
+9. Verified and accepted the new host key fingerprint.
+10. Successfully authenticated and established remote access.
 
 ## Skills Demonstrated
 
