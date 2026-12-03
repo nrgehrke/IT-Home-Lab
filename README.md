@@ -10,10 +10,10 @@ This repository is to build a portfolio of hands-on IT projects documenting my e
   - CompTIA Sec+
 
 ## Equipment
-- Desktop
-- HP Laptop
-- Raspberry Pi
-- Lenovo Thinkpad
+- [Desktop](Equipment/Desktop.md)
+- [HP Laptop](Equipment/HP%20Laptop.md)
+- [Raspberry Pi](Equipment/Raspberry%20Pi.md)
+- [Lenovo ThinkPad](Equipment/Lenovo%20ThinkPad.md)
 
 ## Projects
   1. [Raspberry Pi Configuration](Projects/Raspberry%20Pi%20Configuration.md)
