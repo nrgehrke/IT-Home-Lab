@@ -12,7 +12,7 @@ This repository is to build a portfolio of hands-on IT projects documenting my e
 ## Equipment
     - Desktop
     - HP Laptop
-    - Raspberry Pi
+    - RaspberryPi
     - Lenovo Thinkpad
 
 ## Projects
