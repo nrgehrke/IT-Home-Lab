@@ -2,20 +2,20 @@
 This repository is to build a portfolio of hands-on IT projects documenting my experience with vaious IT activities to possibly include: Active Directory, Windows Server, Linux, PowerShell, AWS, Microsoft 365, and networking.
 
   ## Current Certifications (CAO 02 DEC 2026)
-    - AWS Certified Cloud Practitioner
-    - ITIL 4 Foundation
-    - LPI Linux Essentials
-    - CompTIA A+
-    - CompTIA Net+
-    - CompTIA Sec+
+  - AWS Certified Cloud Practitioner
+  - ITIL 4 Foundation
+  - LPI Linux Essentials
+  - CompTIA A+
+  - CompTIA Net+
+  - CompTIA Sec+
 
 ## Equipment
-    - Desktop
-    - HP Laptop
-    - Raspberry Pi
-    - Lenovo Thinkpad
+- Desktop
+- HP Laptop
+- Raspberry Pi
+- Lenovo Thinkpad
 
 ## Projects
-    1. [Raspberry Pi Configuration](Projects/Raspberry%Pi%Configuration.md)
+  1. [Raspberry Pi Configuration](Projects/Raspberry%20Pi%20Configuration.md)
   
   
