@@ -16,6 +16,6 @@ This repository is to build a portfolio of hands-on IT projects documenting my e
     - Lenovo Thinkpad
 
 ## Projects
-    1. RaspberryPi Configuration
+    1. [Raspberry Pi Configuration](Projects/Raspberry%Pi%Configuration.md)
   
   
