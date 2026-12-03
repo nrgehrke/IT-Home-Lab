@@ -17,5 +17,5 @@ This repository is to build a portfolio of hands-on IT projects documenting my e
 
 ## Projects
   1. [Raspberry Pi Configuration](Projects/Raspberry%20Pi%20Configuration.md)
-  
+  2. [SSH Key Authentication and Hardening](Projects/SSH%20Key%20Authentication%20and%20Hardening.md)
   
