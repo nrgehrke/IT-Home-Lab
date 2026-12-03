@@ -1,7 +1,7 @@
 # IT-Home-Lab
-This repository is to build a portfolio of hands-on IT projects documenting my experience with Active Directory, Windows Server, Linux, PowerShell, AWS, Microsoft 365, and networking.
+This repository is to build a portfolio of hands-on IT projects documenting my experience with vaious IT activities to possibly include: Active Directory, Windows Server, Linux, PowerShell, AWS, Microsoft 365, and networking.
 
-  ## Current Certifications
+  ## Current Certifications (CAO 02 DEC 2026)
     - AWS Certified Cloud Practitioner
     - ITIL 4 Foundation
     - LPI Linux Essentials
@@ -9,11 +9,13 @@ This repository is to build a portfolio of hands-on IT projects documenting my e
     - CompTIA Net+
     - CompTIA Sec+
 
-  ## Current Goal
-    Build a home lab featuring
-      - Active Directory
-      - Windows Server
-      - Linux
-      - PowerShell
-      - AWS
-      - Microsoft 365
+## Equipment
+    - Desktop
+    - HP Laptop
+    - Raspberry Pi
+    - Lenovo Thinkpad
+
+## Projects
+    1. RaspberryPi Configuration
+  
+  
